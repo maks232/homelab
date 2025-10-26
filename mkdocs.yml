@@ -1,0 +1,46 @@
+site_name: Homelab
+site_description: Mein privates Homelab für digitale Souveränität
+repo_url: https://github.com/maks232/homelab
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: teal
+  features:
+    - navigation.sections
+    - toc.integrate
+    - content.code.annotate
+nav:
+  - Übersicht: index.md
+  - Architektur: architecture.md
+  - Module:
+      - Core Services: modules/core.md
+      - Task Offloading: modules/offloading.md
+      - Automatisierung: modules/automation.md
+      - Sicherheit: modules/security.md
+  - Setup:
+      - Ansible: setup/ansible.md
+      - Docker: setup/docker.md
+      - Monitoring: setup/monitoring.md
+  - Hardware: hardware.md
+  - Roadmap: roadmap.md
+  - Anhang:
+      - Glossar: appendix/glossary.md
+      - Ressourcen: appendix/resources.md
+extra:
+  social:
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/maksimbock/
+    - icon: fontawesome/brands/github
+      link: https://github.com/maks232
+markdown_extensions:
+  - toc:
+      permalink: true
+  - admonition
+  - codehilite
+  - footnotes
+  - tables
+  - def_list
+  - attr_list
+  - md_in_html

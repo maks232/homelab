@@ -1,0 +1,28 @@
+# Secrets und sensible Dateien
+.env
+*.pem
+*.key
+*.crt
+*.enc
+*.vault
+*.secrets
+ansible/inventory.yml
+ansible/vault_password.txt
+
+# Temporäre Daten
+__pycache__/
+*.log
+*.tmp
+*.bak
+
+# System & Cache
+.idea/
+.vscode/
+.DS_Store
+.cache/
+site/
+
+# Docker & Build Artefakte
+docker-compose.override.yml
+.env.local
+*.tar
